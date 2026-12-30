@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.5.0"
+kotlin = "2.4.21"
 
 [libraries]
 datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version = "0.8.0" }
